@@ -1,4 +1,4 @@
-## Parameters to vary for Learning Models
+## Parameters that could be varied for interfacing with Learning Models
 
 The parameters that could be passed while launching AMBF simulator can be found by adding the argument --help
 
