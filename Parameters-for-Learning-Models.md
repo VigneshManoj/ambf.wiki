@@ -1,6 +1,7 @@
 ## Parameters that could be varied while interfacing with Learning Models
 
 The parameters that could be passed while launching AMBF simulator can be found by adding the argument --help <br/>
+The below factors could be used to help make the give control over AMBF while interfacing with learning models: <br/>
 **dynamic_loop_freq** helps control the frequency of underlying physics solver loop <br/>
 **sim_speed_factor** can be used to change the simulation speed (By default equal to 1) <br/>
 **wall_time** denotes the System Clock (Wall Clock) in seconds <br/>
@@ -9,7 +10,6 @@ The parameters that could be passed while launching AMBF simulator can be found 
 Another variable that can be used in the learning models python code is <br/>
 **enable_step_throttling** is a Boolean that can be used to enable/disable physics simulation throttling <br/>
 
-The above factors could be used to help make the give control over AMBF while interfacing with learning models.
 The dynamic loop frequency can be used to set the number of smaller iterations the simulation computes for a given unit time step. <br/>
 _For example_: When the dynamic_loop_frequency is set to 1000Hz. It breaks down 1 second into 1000 small parts and the physics solver computes the output 1000 times in 1 second. <br/>
 The wall time is independent of the simulation time. For Real-time applications when a 1000Hz dynamic_loop_frequency is set, it breaks it down into 1000 smaller time iterations. <br/>
