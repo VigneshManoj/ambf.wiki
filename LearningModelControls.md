@@ -1,0 +1,37 @@
+## Parameters to vary for Learning Models
+
+The parameters that could be passed while launching AMBF simulator can be found by adding the argument --help
+
+**dynamic_loop_freq** helps control the frequency of underlying physics solver loop
+**sim_speed_factor** can be used to change the simulation speed (By default equal to 1)
+**wall_time** denotes the System Clock (Wall Clock) in seconds
+**sim_time** denotes the time of the physics simulation (For Real-Time **sim_time** == **wall_time**)
+**fixed_phx_timestep** makes the simulation wait for a given time, while receiving input from the algorithm (helps avoid corruption of data transfer)
+
+Another variable that can be used in the learning models python code is
+**enable_step_throttling** is a Boolean that can be used to enable/disable physics simulation throttling
+
+The above factors could be used to help make the give control over AMBF while interfacing with learning models.
+The dynamic loop frequency can be used to set the number of smaller iterations the simulation computes for a given unit time step.
+For example: When the dynamic_loop_frequency is set to 1000Hz. It breaks down 1 second into 1000 small parts and the physics solver computes the output 1000 times in 1 second.dynamic_loop_freq
+The wall time is independent of the simulation time. For Real-time applications when a 1000Hz dynamic_loop_frequency is set, it breaks it down into 1000 smaller time iterations.
+The simulation time denotes the time being followed by the physics simulation which may or may not be equal to wall time. The sim_time would be same as wall_time unless the sim_speed_factor is changed.
+The simulation speed factor could be used to make AMBF compute its iterations faster.
+For example: If the sim_speed_factor is set to 2, then the simulation computes all the calculations twice the normal speed.
+Let's say, the arguments passed are --p 1000 -s 2
+The above arguments denote that the user wants AMBF simulation time step to be twice the unit wall time step.
+Therefore, a unit simulation time step would be divided into 1000 smaller iterations while computing the physics. And for a unit time step in wall time, technically the number of iterations computed would be 2000.
+Now, the Step throttling is a special feature added in AMBF to run the simulation based on the rate of messages transmitted by the learning code.
+Let's say, the learning algorithm was written in python. When the enable_step_throttling is set to True, AMBF will wait until an input is received from the python code to run the next iteration.
+It could be seen as a way to make AMBF adapt to the python code data transmission speed. During throttling, the simulation does its calculation based on a parallel thread and continues normal execution once an input is received.
+The fixed frequency time step can be seen as a buffer. AMBF waits for a fixed time step each time an input is received from the python code. While training it's better to set this to 1 to avoid any loss of data while transmission.
+
+For certain cases, it would be good idea to set enable_step_throttling to False and sometimes True depending on the application.
+When enable_step_throttling is set to False, AMBF and the python code runs independently of each other. Therefore, both of the applications are not dependent on each other to proceed to next iteration.
+When sim_speed_factor is being changed from it's default value, enable_step_throttling should be set to False (otherwise it sim_speed_factor will not make any difference, since AMBF will give control over to python code for running iterations)
+
+Example:
+Arguments passed :  -p 100 -t 1 -s 5
+and enable_step_throttling is set to False
+
+The above commands would make AMBF wait for 1 second to receive all the inputs from the python code and then compute 100 smaller iterations for a unit simulation time step and would repeat this 5 times before a unit time step is increased in wall time.
