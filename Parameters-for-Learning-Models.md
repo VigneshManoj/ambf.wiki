@@ -18,7 +18,7 @@ The simulation speed factor could be used to make AMBF compute its iterations fa
 _For example:_ If the sim_speed_factor is set to 2, then the simulation computes all the calculations twice the normal speed. <br/>
 Let's say, the arguments passed are --p 1000 -s 2
 The above arguments denote that the user wants AMBF simulation time step to be twice the unit wall time step.
-Therefore, a unit simulation time step would be divided into 1000 smaller iterations while computing the physics. And for a unit time step in wall time, technically the number of iterations computed would be 2000. <br/>
+Therefore, a unit simulation time step would be divided into 1000 smaller iterations while computing the physics. And for half an unit time step in wall time, technically the number of iterations computed would be 1000. <br/>
 Now, the Step throttling is a special feature added in AMBF to run the simulation based on the rate of messages transmitted by the learning code. <br/>
 Let's say, the learning algorithm was written in python. When the enable_step_throttling is set to True, AMBF will wait until an input is received from the python code to run the next iteration. <br/>
 It could be seen as a way to make AMBF adapt to the python code data transmission speed. During throttling, the simulation does its calculation based on a parallel thread and continues normal execution once an input is received. <br/>
