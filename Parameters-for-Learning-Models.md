@@ -1,7 +1,7 @@
 ## Parameters that could be varied while interfacing with Learning Models
 
 The parameters that could be passed while launching AMBF simulator can be found by adding the argument --help <br/>
-The below factors could be used to help make the give control over AMBF while interfacing with learning models: <br/>
+The below factors could be used to help give control over AMBF while interfacing with learning models: <br/>
 **dynamic_loop_freq** helps control the frequency of underlying physics solver loop <br/>
 **sim_speed_factor** can be used to change the simulation speed (By default equal to 1) <br/>
 **wall_time** denotes the System Clock (Wall Clock) in seconds <br/>
