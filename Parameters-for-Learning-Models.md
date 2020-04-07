@@ -7,7 +7,7 @@ The below factors could be used to help give control over AMBF while interfacing
 **wall_time** denotes the System Clock (Wall Clock) in seconds <br/>
 **sim_time** denotes the time of the physics simulation (For Real-Time **sim_time** == **wall_time**) <br/>
 **fixed_phx_timestep** makes the simulation wait for a given time, while receiving input from the algorithm (helps avoid corruption of data during transfer) <br/>
-Another variable that can be used in the learning models python code is <br/>
+Another variable that can be used in the learning models python code is: <br/>
 **enable_step_throttling** is a Boolean that can be used to enable/disable physics simulation throttling <br/>
 
 The dynamic loop frequency can be used to set the number of smaller iterations the simulation computes for a given unit time step. <br/>
