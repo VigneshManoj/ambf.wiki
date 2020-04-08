@@ -9,7 +9,7 @@ The below factors could be used to help give control over AMBF while interfacing
 **fixed_phx_timestep** makes the simulation wait for a given time, while receiving input from the algorithm (helps avoid corruption of data during transfer) <br/>
 Another variable that can be used in the learning models python code is: <br/>
 **enable_step_throttling** is a Boolean that can be used to enable/disable physics simulation throttling <br/>
-<p align="center">
+
 The dynamic loop frequency can be used to set the number of smaller iterations the simulation computes for a given unit time step. <br/>
 _For example_: When the dynamic_loop_frequency is set to 1000Hz. It breaks down 1 second into 1000 small parts and the physics solver computes the output 1000 times in 1 second. <br/>
 The wall time is independent of the simulation time. For Real-time applications when a 1000Hz dynamic_loop_frequency is set, it breaks it down into 1000 smaller time iterations. <br/>
@@ -26,7 +26,7 @@ The fixed frequency time step can be seen as a buffer. AMBF waits for a fixed ti
 For certain cases, it would be good idea to set enable_step_throttling to False and other times True depending on the application. <br/>
 When enable_step_throttling is set to False, AMBF and the python code runs independently of each other. Therefore, both of the applications are not dependent on each other to proceed to next iteration.
 When sim_speed_factor is being changed from it's default value, enable_step_throttling should be set to False (otherwise it sim_speed_factor will not make any difference, since AMBF will give control over to python code for running iterations) <br/>
-</p>
+
 _Example:_
 Arguments passed :  -p 100 -t 1 -s 5
 and enable_step_throttling is set to False
