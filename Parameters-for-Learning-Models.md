@@ -35,12 +35,12 @@ The above commands would make AMBF wait for 1 second to receive all the inputs f
 
 ## Multiple Instances of AMBF
 
-Multiple instances of AMBF could be created by running multiple roscore. Multiple roscore's could be run by specifying the Port Number along with roscore using flag -p. </br>
-Example: roscore -p 11315 </br>
-In each terminal you would like to use the same instance of roscore, you would need to export the ROS_MASTER_URI. </br>
-Example: export ROS_MASTER_URI=http://name:11315/ </br>
-Now, while launching AMBF, you can provide a namespace to each instance of AMBF to help avoid confusion using the flag --ns. </br>
-Example: ./ambf_simulator -l 5,22 -p 1000 -t 1 -s 2 --ns /test1/ </br>
-	 ./ambf_simulator -l 5,22 -p 1000 --ns /test2/ </br>
+Multiple instances of AMBF could be created by running multiple roscore. Multiple roscore's could be run by specifying the Port Number along with roscore using flag -p. <br/>
+Example: roscore -p 11315 <br/>
+In each terminal you would like to use the same instance of roscore, you would need to export the ROS_MASTER_URI. <br/>
+Example: export ROS_MASTER_URI=http://name:11315/ <br/>
+Now, while launching AMBF, you can provide a namespace to each instance of AMBF to help avoid confusion using the flag --ns. <br/>
+Example: ./ambf_simulator -l 5,22 -p 1000 -t 1 -s 2 --ns /test1/ <br/>
+	 ./ambf_simulator -l 5,22 -p 1000 --ns /test2/ <br/>
 
 Therefore, one can run multiple trainings at the same moment to help utilize time better.
