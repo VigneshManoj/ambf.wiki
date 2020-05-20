@@ -12,6 +12,7 @@ The below factors could be used to help give control over AMBF while interfacing
 Another variable that can be used with learning models is: <br/>
 **enable_step_throttling** It is a Boolean that can be used to enable/disable physics simulation throttling. <br/>
 
+
 * The dynamic loop frequency can be used to set the number of smaller iterations the simulation computes for a given unit time step. <br/>
   _Example_: When the dynamic_loop_frequency is set to 1000Hz. It breaks down 1 second into 1000 small parts and the physics solver computes the output 1000 times in 1  second. <br/>
 * The wall time is independent of the simulation time. For Real-time applications when a 1000Hz dynamic_loop_frequency is set, it breaks it down into 1000 smaller time  iterations. <br/>
@@ -38,7 +39,8 @@ _Example:_ roscore -p 11315 <br/>
 In each terminal you would like to use the same instance of roscore, you would need to export the ROS_MASTER_URI. <br/>
 _Example:_ export ROS_MASTER_URI=http://name:11315/ <br/>
 Now, while launching AMBF, you can provide a namespace to each instance of AMBF to help avoid confusion using the flag --ns. <br/>
-_Example:_ ./ambf_simulator -l 5,22 -p 1000 -t 1 -s 2 --ns /test1/ <br/>
-	   ./ambf_simulator -l 5,22 -p 1000 --ns /test2/ <br/>
+_Example:_ 
+./ambf_simulator -l 5,22 -p 1000 -t 1 -s 2 --ns /test1/ <br/>
+./ambf_simulator -l 5,22 -p 1000 --ns /test2/ <br/>
 
 Therefore, one can run multiple trainings at the same moment to help utilize time better.
