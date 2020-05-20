@@ -14,18 +14,17 @@
 * Installing PyKDL
   1. May need to install ccmake: sudo apt-get install cmake-curses-gui
   2. Clone orocos kinematics dynamics version 1.3.1 from their github link (https://github.com/orocos/orocos_kinematics_dynamics/releases) 
-  3. cd <path/to/orocos_kinematics_dynamics> 
-  4. cd orocos_kdl 
-  5. mkdir build && cd build 
-  6. ccmake -DCMAKE_BUILD_TYPE=Release .. 
-  7. make -j4 
-  8. sudo make install 
-  9. cd <path/to/orocos_kinematics_dynamics/python_orocos_kdl> 
-  10. mkdir build && cd build 
-  11. ccmake -DCMAKE_BUILD_TYPE=Release -DPYTHON_VERSION=3 .. 
-  12. make -j4 
-  13. Copy the PyKDL.so file present at <path/to/orocos_kinematics_dynamics/python_orocos_kdl/build> into the <path/to/virtual_environment/lib/python-X/site-packages> 
-  14. Also copy the PyKDL.so file to the directory where the python script is being executed 
+  3. cd <path/to/orocos_kinematics_dynamics/orocos_kdl> 
+  4. mkdir build && cd build 
+  5. ccmake -DCMAKE_BUILD_TYPE=Release .. 
+  6. make -j4 
+  7. sudo make install 
+  8. cd <path/to/orocos_kinematics_dynamics/python_orocos_kdl> 
+  9. mkdir build && cd build 
+  10. ccmake -DCMAKE_BUILD_TYPE=Release -DPYTHON_VERSION=3 .. 
+  11. make -j4 
+  12. Copy the PyKDL.so file present at <path/to/orocos_kinematics_dynamics/python_orocos_kdl/build> into the <path/to/virtual_environment/lib/python-X/site-packages> 
+  13. Also copy the PyKDL.so file to the directory where the python script is being executed 
 
 * NOTE: While using ccmake:
 	* Edit the orocos_kdl_DIR. It should point to <path/to/orocos_kinematics_dynamics/orocos_kdl> 
