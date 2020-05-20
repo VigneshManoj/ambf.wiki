@@ -39,8 +39,8 @@ _Example:_ roscore -p 11315 <br/>
 In each terminal you would like to use the same instance of roscore, you would need to export the ROS_MASTER_URI. <br/>
 _Example:_ export ROS_MASTER_URI=http://name:11315/ <br/>
 Now, while launching AMBF, you can provide a namespace to each instance of AMBF to help avoid confusion using the flag --ns. <br/>
-_Example:_ 
-./ambf_simulator -l 5,22 -p 1000 -t 1 -s 2 --ns /test1/ <br/>
-./ambf_simulator -l 5,22 -p 1000 --ns /test2/ <br/>
+_Example:_ <br/>
+	./ambf_simulator -l 5,22 -p 1000 -t 1 -s 2 --ns /test1/ <br/>
+	./ambf_simulator -l 5,22 -p 1000 --ns /test2/ <br/>
 
 Therefore, one can run multiple trainings at the same moment to help utilize time better.
