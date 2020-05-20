@@ -27,6 +27,6 @@
   13. Also copy the PyKDL.so file to the directory where the python script is being executed 
 
 * NOTE: While using ccmake:
-	* Edit the orocos_kdl_DIR. It should point to <path/to/orocos_kinematics_dynamics/orocos_kdl> 
-	* Press t for advanced view, then edit the PYTHON_EXECUTABLE. It should point to < path/to/virtual_environment/bin/python> 
+	* Edit orocos_kdl_DIR, it should point to <path/to/orocos_kinematics_dynamics/orocos_kdl> 
+	* Press 't' for advanced view and edit the PYTHON_EXECUTABLE. It should point to <path/to/virtual_environment/bin/python> 
  
