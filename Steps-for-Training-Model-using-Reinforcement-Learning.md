@@ -17,7 +17,11 @@ Prerequisites that needs to be run at start: <br>
       <li>**NOTE:** Ensure that AMBF and Python code is running the same instance of roscore by sourcing the ROS environment variables (export ROS_MASTER_URI=http://system_name:11315/) </li>
       </ul>
   </li>
-  <li><a href="https://github.com/WPI-AIM/ambf/wiki/Launching-the-Simulator">Launch AMBF </a></li>
+  <li>Launch <a href="https://github.com/WPI-AIM/ambf/wiki/Launching-the-Simulator">AMBF</a> and with the flags:
+      <ul>
+      <li>./ambf_simulator -l 5,22 -p 2000 -t 1 -s 2 --ns /test1/ </li>
+      </ul>
+  </li>
   <li>Milk</li>
 </ol> 
 
