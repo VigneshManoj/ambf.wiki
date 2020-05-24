@@ -13,10 +13,11 @@ Prerequisites that needs to be run at start: <br>
 <ol>
   <li>Launch roscore (either on default port or custom port):
       <ul>
-      <li>roscore -p 11315 –ns /test/</li>
+      <li>roscore -p 11315 </li>
+      <li>**NOTE:** Ensure that AMBF and Python code is running the same instance of roscore by sourcing the ROS environment variables (export ROS_MASTER_URI=http://system_name:11315/) </li>
       </ul>
   </li>
-  <li>Tea</li>
+  <li><a href="https://github.com/WPI-AIM/ambf/wiki/Launching-the-Simulator">Launch AMBF </a></li>
   <li>Milk</li>
 </ol> 
 
