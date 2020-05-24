@@ -32,3 +32,4 @@
 **Reinforcement Learning**
 * [Parameters for Learning Models](https://github.com/WPI-AIM/ambf/wiki/Parameters-for-Learning-Models)
 * [Installation of PyKDL for Python3](https://github.com/WPI-AIM/ambf/wiki/PyKDL-Installation-for-Python3)
+* [Steps for Training a Model using Reinforcement Learning](https://github.com/WPI-AIM/ambf/wiki/Steps-for-Training-Model-using-Reinforcement-Learning)
