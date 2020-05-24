@@ -16,9 +16,10 @@ Prerequisites: <br>
       </ul>
   </li>
   <li>Install <a href="https://wiki.ros.org/melodic/Installation/Ubuntu ">ROS</a> for Ubuntu (tested for Ubuntu 18.04 and ROS Melodic)</li>
-  <li>Create a virtual environment
+  <li>Virtual environment
       <ul>
       <li>pip install virtualenv </li>
+      <li>python3 -m virtualenv_name /path/to/virtual/environment</li>
       <li>source /path/to/virtual_environment/bin/activate</li>
       <li>pip install tensorflow==1.14.0</li>
       <li>pip install rospkg </li>
