@@ -1,1 +1,1 @@
-![Workflow for creating and training Model for the PSM Environment](https://wpi0-my.sharepoint.com/:i:/g/personal/vvarier_wpi_edu/Ed7u62SDywVDpIUQ-6l9XkMBar6iy4LBWiUxAVy-cxBfgQ?e=DcfCcY)
+[Workflow for creating and training Model for the PSM Environment](Images/dVRK Arms AMBF Simulator.png)
