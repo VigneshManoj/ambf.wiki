@@ -10,11 +10,12 @@ The two continuous space RL techniques selected to explore was DDPG and HER with
 <br>
 Prerequisites: <br>
  <ol>
-  <li>If training using GPU, install CUDA, cuDNN</li>
+  <li>If training using GPU, install CUDA, cuDNN
       <ul>
       <li>Ensure compatibility using TensorFlow <a href="https://www.tensorflow.org/install/source#common_installation_problems">link</a></li>
       </ul>
-  <li>Milk</li>
+  </li>
+  <li>Install <a href="https://wiki.ros.org/melodic/Installation/Ubuntu ">ROS</a> for Ubuntu (tested for Ubuntu 18.04 and ROS Melodic)</li>
   <li>Create a virtual environment
       <ul>
       <li>pip install virtualenv </li>
