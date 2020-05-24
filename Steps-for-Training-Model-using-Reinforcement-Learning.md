@@ -22,10 +22,11 @@ Prerequisites that needs to be run at start: <br>
       <li>./ambf_simulator -l 5,22 -p 2000 -t 1 -s 2 --ns /test1/ </li>
       </ul>
   </li>
-  <li>Source the virtual environment in a terminal</li>
+  <li>Source the virtual environment in a terminal
       <ul>
       <li>source /path/to/virtual_environment/bin/activate</li>
       </ul>
+  </li>
   <li>export ROS_MASTER_URI=http://system_name:11315/</li>
   <li>Run the Training code (assuming the algorithm selected is HER with DDPG):
       <ul>
