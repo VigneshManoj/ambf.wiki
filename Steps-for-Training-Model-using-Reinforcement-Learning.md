@@ -8,13 +8,33 @@ The two continuous space RL techniques selected to explore was DDPG and HER with
 <figcaption><br>Workflow for creating and training Model for the PSM Environment</figcaption>
 </p>
 <br>
+Prerequisites: <br>
+ <ol>
+  <li>If training using GPU, install CUDA, cuDNN</li>
+      <ul>
+      <li>Ensure compatibility using TensorFlow <a href="https://www.tensorflow.org/install/source#common_installation_problems">link</a></li>
+      </ul>
+  <li>Milk</li>
+  <li>Create a virtual environment
+      <ul>
+      <li>pip install virtualenv </li>
+      <li>source /path/to/virtual_environment/bin/activate</li>
+      <li>pip install tensorflow==1.14.0</li>
+      <li>pip install rospkg </li>
+      <li>pip install PyYAML </li>
+      <li>pip install matplotlib </li>
+      <li> Install <a href="https://stable-baselines.readthedocs.io/en/master/guide/install.html">Stable-Baselines</a></li>
+      <li>pip install pandas </li>
+      </ul>
+  </li>
+</ol> 
 
-Prerequisites that needs to be run at start: <br>
+Steps for starting training: <br>
 <ol>
   <li>Launch roscore (either on default port or custom port):
       <ul>
       <li>roscore -p 11315 </li>
-      <li>**NOTE:** Ensure that AMBF and Python code is running the same instance of roscore by sourcing the ROS environment variables (export ROS_MASTER_URI=http://system_name:11315/) </li>
+      <li>**NOTE:** Ensure that AMBF and Python code is running the same instance of roscore by sourcing the ROS environment variables (export ROS_MASTER_URI=http://system_name:11315/)</li>
       </ul>
   </li>
   <li>Launch <a href="https://github.com/WPI-AIM/ambf/wiki/Launching-the-Simulator">AMBF</a> with the flags:
@@ -36,7 +56,7 @@ Prerequisites that needs to be run at start: <br>
   <li>Model should start training and log TensorBoard files at /path/to/ambf/ambf_ros_modules/ambf_comm/scripts/RL/TensorBoard_log_files</li>
   <li>Evaluate the trained model, for example:
       <ul>
-      <li>Finding the success rate of achieving the goal</li>
+      <li>Find the success rate of achieving the goal</li>
       <li>Rewards received over an episode</li>
       </ul>
   </li>
