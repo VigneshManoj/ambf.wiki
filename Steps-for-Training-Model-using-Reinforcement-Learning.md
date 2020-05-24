@@ -17,12 +17,36 @@ Prerequisites that needs to be run at start: <br>
       <li>**NOTE:** Ensure that AMBF and Python code is running the same instance of roscore by sourcing the ROS environment variables (export ROS_MASTER_URI=http://system_name:11315/) </li>
       </ul>
   </li>
-  <li>Launch <a href="https://github.com/WPI-AIM/ambf/wiki/Launching-the-Simulator">AMBF</a> and with the flags:
+  <li>Launch <a href="https://github.com/WPI-AIM/ambf/wiki/Launching-the-Simulator">AMBF</a> with the flags:
       <ul>
       <li>./ambf_simulator -l 5,22 -p 2000 -t 1 -s 2 --ns /test1/ </li>
       </ul>
   </li>
-  <li>Milk</li>
+  <li>Source the virtual environment in a terminal</li>
+      <ul>
+      <li>source /path/to/virtual_environment/bin/activate</li>
+      </ul>
+  <li>export ROS_MASTER_URI=http://system_name:11315/</li>
+  <li>Run the Training code (assuming the algorithm selected is HER with DDPG):
+      <ul>
+      <li>python3 stable_baseline_her.py</li>
+      </ul>
+  </li>
+  <li>Model should start training and log TensorBoard files at /path/to/ambf/ambf_ros_modules/ambf_comm/scripts/RL/TensorBoard_log_files</li>
+  <li>Evaluate the trained model, for example:
+      <ul>
+      <li>Finding the success rate of achieving the goal</li>
+      <li>Rewards received over an episode</li>
+      </ul>
+  </li>
+  <li>If results are unsatisfactory:
+      <ul>
+      <li>Check the TensorBoard log to find anomalies during training</li>
+      <li>Restart training from a previous checkpoint</li>
+      <li>Restart training with new model parameters</li>
+      <li>Try reducing the workspace of the robot</li>
+      </ul>
+  </li>
 </ol> 
 
 
