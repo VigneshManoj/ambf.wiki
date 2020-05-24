@@ -17,6 +17,8 @@
   * [World State Payload](https://github.com/WPI-AIM/ambf/wiki/World-State-Payload)
   * [World Command Payload](https://github.com/WPI-AIM/ambf/wiki/World-Command-Payload)
 * [The AMBF Format](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
+
+**Reinforcement Learning**
 * [Parameters for Learning Models](https://github.com/WPI-AIM/ambf/wiki/Parameters-for-Learning-Models)
 * [Installation of PyKDL for Python3](https://github.com/WPI-AIM/ambf/wiki/PyKDL-Installation-for-Python3)
 
