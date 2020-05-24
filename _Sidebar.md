@@ -18,10 +18,6 @@
   * [World Command Payload](https://github.com/WPI-AIM/ambf/wiki/World-Command-Payload)
 * [The AMBF Format](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
 
-**Reinforcement Learning**
-* [Parameters for Learning Models](https://github.com/WPI-AIM/ambf/wiki/Parameters-for-Learning-Models)
-* [Installation of PyKDL for Python3](https://github.com/WPI-AIM/ambf/wiki/PyKDL-Installation-for-Python3)
-
   **MultiBody Data-Blocks**
   * [Header Data-Block](https://github.com/WPI-AIM/ambf/wiki/Multibody-Header-Data-Block)
   * [Body Data-Block](https://github.com/WPI-AIM/ambf/wiki/Multibody-Body-Data-Block)
@@ -32,3 +28,7 @@
   * [Header Data-Block](https://github.com/WPI-AIM/ambf/wiki/World-Header-Data-Block)
   * [Light Data-Block](https://github.com/WPI-AIM/ambf/wiki/World-Light-Data-Block)
   * [Camera Data-Block](https://github.com/WPI-AIM/ambf/wiki/World-Camera-Data-Block)
+
+**Reinforcement Learning**
+* [Parameters for Learning Models](https://github.com/WPI-AIM/ambf/wiki/Parameters-for-Learning-Models)
+* [Installation of PyKDL for Python3](https://github.com/WPI-AIM/ambf/wiki/PyKDL-Installation-for-Python3)
