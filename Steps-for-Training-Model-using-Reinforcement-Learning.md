@@ -25,7 +25,7 @@ Prerequisites: <br>
       <li>pip install rospkg </li>
       <li>pip install PyYAML </li>
       <li>pip install matplotlib </li>
-      <li> Install <a href="https://stable-baselines.readthedocs.io/en/master/guide/install.html">Stable-Baselines</a></li>
+      <li> Install <a href="https://stable-baselines.readthedocs.io/en/master/guide/install.html">Stable-Baselines</a> (If the version is 2.10.0, then make sure to apply the <a href="https://github.com/hill-a/stable-baselines/commit/3069a0e859afd23879def492b8c57896a6c45faa">fix for HER</a>)</li>
       <li>pip install pandas </li>
       </ul>
   </li>
