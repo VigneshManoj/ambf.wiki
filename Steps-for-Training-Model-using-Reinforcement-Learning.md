@@ -42,6 +42,7 @@ Steps for starting training: <br>
   <li>Launch <a href="https://github.com/WPI-AIM/ambf/wiki/Launching-the-Simulator">AMBF</a> with the flags:
       <ul>
       <li>./ambf_simulator -l 5,22 -p 2000 -t 1 -s 2 --ns /test1/ </li>
+      <li>If running AMBF headless, then ./ambf_simulator -l 5,22 -p 2000 -g 0 -t 1 -s 2 --ns /test1/ </li>
       </ul>
   </li>
   <li>Source the virtual environment in a terminal
