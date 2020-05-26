@@ -12,7 +12,7 @@ Prerequisites: <br>
  <ol>
   <li>If training using GPU, install CUDA, cuDNN
       <ul>
-      <li>Ensure compatibility using TensorFlow <a href="https://www.tensorflow.org/install/source#common_installation_problems">link</a></li>
+      <li>Ensure compatibility using <a href="https://www.tensorflow.org/install/source#common_installation_problems">TensorFlow link</a></li>
       </ul>
   </li>
   <li>Install <a href="https://wiki.ros.org/melodic/Installation/Ubuntu ">ROS</a> for Ubuntu (tested for Ubuntu 18.04 and ROS Melodic)</li>
