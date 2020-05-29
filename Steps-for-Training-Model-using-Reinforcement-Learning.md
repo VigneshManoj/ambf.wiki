@@ -55,10 +55,11 @@ Steps for starting training: <br>
       <li>python3 stable_baseline_her.py</li>
       </ul>
   </li>
-  <li>Model should start training and log TensorBoard files at /path/to/ambf/ambf_ros_modules/ambf_comm/scripts/RL/TensorBoard_log_files</li>
+  <li>Model should start training and log TensorBoard files at /path/to/ambf/ambf_ros_modules/ambf_comm/scripts/RL/TensorBoard_log_files
       <ul>
       <li>If an OpenCV import error occurs, go to the python files at /path/to/virtual_environment/lib/pythonX/site-packages/stable-baselines: /common/atari_wrappers.py, /gail/dataset/dataset.py, /gail/dataset/record_expert.py and comment the lines: import cv2 and cv2.ocl.setUseOpenCL(False) </li>
-      </ul>
+      </ul> 
+  </li>
   <li>Evaluate the trained model, for example:
       <ul>
       <li>Find the success rate of achieving the goal</li>
