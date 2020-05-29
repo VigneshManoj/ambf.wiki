@@ -19,7 +19,7 @@ Prerequisites: <br>
   <li>Virtual environment
       <ul>
       <li>pip install virtualenv </li>
-      <li>python3 -m virtualenv_name /path/to/virtual/environment</li>
+      <li>virtualenv -p python3 virtualenv_name</li>
       <li>source /path/to/virtual_environment/bin/activate</li>
       <li>pip install tensorflow==1.14.0</li>
       <li>pip install rospkg </li>
