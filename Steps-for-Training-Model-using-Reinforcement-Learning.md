@@ -16,6 +16,7 @@ Prerequisites: <br>
       </ul>
   </li>
   <li>Install <a href="https://wiki.ros.org/melodic/Installation/Ubuntu ">ROS</a> for Ubuntu (tested for Ubuntu 18.04 and ROS Melodic)</li>
+  <li>Install SIP and PyKDL for Python3 (<a href="https://github.com/VigneshManoj/ambf/wiki/PyKDL-Installation-for-Python3">Installation of PyKDL for Python3</a>)</li>
   <li>Virtual environment
       <ul>
       <li>pip install virtualenv </li>
